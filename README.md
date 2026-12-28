@@ -1,10 +1,18 @@
 <div align="center">
+  
+### me.
+
+#### Adrien
+#### 19 years old.
+#### University of Lille
+
+<br>
 
 ### my skills.
 
 <img height="48" src="https://skillicons.dev/icons?i=java,mysql" alt="Java, MySQL" />
 
-<br><br>
+<br>
 
 ### currently learning.
 
