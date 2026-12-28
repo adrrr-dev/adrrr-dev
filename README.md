@@ -6,13 +6,13 @@ $\LARGE\textbf{\textsf{me.}}$
 19 years old.<br>
 University of Lille
 
-<br>
+<br><br>
 
 $\LARGE\textbf{\textsf{my skills.}}$
 
 <img height="48" src="https://skillicons.dev/icons?i=java,mysql" alt="Java, MySQL" />
 
-<br>
+<br><br>
 
 $\LARGE\textbf{\textsf{currently learning.}}$
 
