@@ -16,7 +16,7 @@ $\LARGE\textbf{\textsf{my skills.}}$
 
 $\LARGE\textbf{\textsf{currently learning.}}$
 
-<img height="48" src="https://skillicons.dev/icons?i=docker,redis,mongodb" alt="Docker, Redis, MongoDB" />
+<img height="48" src="https://skillicons.dev/icons?i=rust,docker,redis,mongodb" alt="Rust, Docker, Redis, MongoDB" />
 <img height="48" src="./haproxy.svg" alt="HAProxy" />
 
 </div>
