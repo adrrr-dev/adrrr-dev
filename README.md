@@ -1,19 +1,19 @@
 <div align="center">
-  
-## me.
-### Adrien
-### 19 years old.
-### University of Lille
 
-<br></br>
+### me.
+**Adrien**<br>
+19 years old.<br>
+University of Lille
 
-## my skills.
+<br><br>
+
+### my skills.
 
 <img height="48" src="https://skillicons.dev/icons?i=java,mysql" alt="Java, MySQL" />
 
-<br></br>
+<br><br>
 
-## currently learning.
+### currently learning.
 
 <img height="48" src="https://skillicons.dev/icons?i=docker,redis,mongodb" alt="Docker, Redis, MongoDB" />
 <img height="48" src="./haproxy.svg" alt="HAProxy" />
