@@ -10,7 +10,7 @@ University of Lille
 
 $\LARGE\textbf{\textsf{my skills.}}$
 
-<img height="48" src="https://skillicons.dev/icons?i=java,mysql" alt="Java, MySQL" />
+<img height="48" src="https://skillicons.dev/icons?i=java,mysql,linux,git" alt="Java, MySQL, Linux, Git" />
 
 <br><br>
 
