@@ -1,18 +1,14 @@
 <div align="center">
 
-### Tech Stack
+### Skills
 
-<img height="65" src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img height="65" src="https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-<img height="65" src="https://img.shields.io/badge/Redis-0D1117?style=for-the-badge&logo=redis&logoColor=FF4438" alt="Redis" />
-<img height="65" src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
+<img height="56" src="https://skillicons.dev/icons?i=java,mysql" alt="Java, MySQL" />
 
 <br><br>
 
-### Currently Exploring
+### Learning
 
-<img height="65" src="https://img.shields.io/badge/Unreal_Engine-0D1117?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine" />
-<img height="65" src="https://img.shields.io/badge/Kubernetes-0D1117?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
-<img height="65" src="https://img.shields.io/badge/Rust-0D1117?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+<img height="56" src="https://skillicons.dev/icons?i=docker,redis,mongodb" alt="Docker, Redis, MongoDB" />
+<img height="56" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/haproxy/haproxy-original.svg" alt="HAProxy" />
 
 </div>
