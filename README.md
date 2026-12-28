@@ -1,19 +1,20 @@
 <div align="center">
 
-## me.
+$\LARGE\textbf{\textsf{me.}}$
+
 **Adrien**<br>
 19 years old.<br>
 University of Lille
 
-<br><br>
+<br>
 
-## my skills.
+$\LARGE\textbf{\textsf{my skills.}}$
 
 <img height="48" src="https://skillicons.dev/icons?i=java,mysql" alt="Java, MySQL" />
 
-<br><br>
+<br>
 
-## currently learning.
+$\LARGE\textbf{\textsf{currently learning.}}$
 
 <img height="48" src="https://skillicons.dev/icons?i=docker,redis,mongodb" alt="Docker, Redis, MongoDB" />
 <img height="48" src="./haproxy.svg" alt="HAProxy" />
