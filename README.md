@@ -24,4 +24,11 @@ $\LARGE\textbf{\textsf{learning.}}$
 
 <sub>Rust · Docker · Redis · MongoDB · HAProxy</sub>
 
+<br><br>
+
+$\LARGE\textbf{\textsf{projects.}}$
+
+<img height="48" src="./logo.png" alt="Soon..." />
+
+<sub>Soon...</sub>
 </div>
